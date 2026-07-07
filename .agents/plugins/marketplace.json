@@ -1,0 +1,20 @@
+{
+  "name": "t3-dev-workflow",
+  "interface": {
+    "displayName": "T3 Dev Workflow"
+  },
+  "plugins": [
+    {
+      "name": "t3-dev-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/t3-dev-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

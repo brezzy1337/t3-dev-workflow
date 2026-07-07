@@ -1,0 +1,20 @@
+{
+  "name": "t3-dev-workflow",
+  "version": "0.2.0",
+  "description": "Reusable development workflow skills for TypeScript/Bun web apps: code changes, shipping, PR review, security review, dependency audit, Railway verification, and Cloudflare AI Gateway/provider routing.",
+  "author": {
+    "name": "T3 Workflow Maintainers"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "T3 Dev Workflow",
+    "shortDescription": "Reusable code, ship, review, security, dependency, Railway, and Cloudflare gateway workflows for TypeScript/Bun apps.",
+    "longDescription": "T3 Dev Workflow packages reusable Codex skills for implementing changes, shipping branches, reviewing PRs, reviewing sensitive auth/provider/secret diffs, auditing dependencies, coordinating Railway verification, and designing Cloudflare AI Gateway/provider routing in TypeScript/Bun web-app repositories. Project-specific AGENTS.md or CLAUDE.md guidance remains the source of truth for exact commands and sensitive globs.",
+    "developerName": "T3 Workflow Maintainers",
+    "category": "Productivity",
+    "capabilities": [
+      "skills"
+    ],
+    "defaultPrompt": "Use T3 Dev Workflow to implement, review, ship, verify, or route provider/gateway changes in this TypeScript/Bun app."
+  }
+}
